@@ -4,6 +4,8 @@ A tick-based simulation of an online grocery fulfilment operation, modelling pic
 
 Built as a portfolio project to demonstrate simulation architecture, routing algorithms, and interactive canvas rendering.
 
+**[Live demo](https://oskargarlinski.github.io/shopper-simulation/)**
+
 ---
 
 ## What it simulates
